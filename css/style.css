@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    padding-top: 50px;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: #1f2937;
+    color: white;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav {
+    position: relative;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 350px;
+    background: linear-gradient(to right, #6281b3, #263345);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HQ */
+.hq {
+    padding: 60px;
+    text-align: center;
+}
+
+.hq-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden; /* penting supaya gambar ikut bulat */
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.circle:hover {
+    transform: scale(1.05);
+}
+.circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* supaya tidak gepeng */
+}
+
+.circle span {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    font-size: 14px;
+    padding: 5px 0;
+}
+
+/* CONTACT */
+.contact {
+    padding: 60px;
+    background: #6281b3;
+}
+
+.contact-wrapper {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: #345994;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.result-box {
+    flex: 1;
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* PROFILE PAGE */
+.banner {
+    height: 300px;
+    background: linear-gradient(to right, #6281b3, #263345);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about, .vision-mission {
+    padding: 80px 60px;
+}
+
+.vision-mission {
+    display: flex;
+    gap: 40px;
+}
+
+.about h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+.vm-box {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .contact-wrapper,
+    .vision-mission {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #1f2937;
+        position: absolute;
+        top: 50px;
+        right: 0;
+        padding: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hq-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Supaya tidak ketutup navbar fixed */
+#contact {
+    scroll-margin-top: 100px;
+}
+
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyCompany</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    <a href="index.html">
+        <img src="assets/logo revou.png" alt="Company Logo">
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Our Profile</a></li>
+            <li><a href="#hq">Portofolio</a></li>
+            <li><a href ="#contact">Message Us</a></li>
+        </ul>
+        <div class="hamburger">&#9776;</div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1 id="welcomeText">Hi, Guest</h1>
+    <p>Welcome to Our Website</p>
+</section>
+
+<!-- HEADQUARTER -->
+<section class="hq" id="hq">
+    <h2>Me, My Campus, and My Internship Experience</h2>
+    <div class="hq-container">
+        <div class="circle">
+            <img src="assets/foto 1.jpg" alt="Jakarta">
+            <span>Jakarta</span>
+        </div>
+        
+        <div class="circle">
+            <img src="assets/foto 2.jpg" alt="Bandung">
+            <span>Bandung</span>
+        </div>
+
+        <div class="circle">
+            <img src="assets/foto 3.jpg" alt="Surabaya">
+            <span>Surabaya</span>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Message Us</h2>
+
+    <div class="contact-wrapper">
+        <form id="messageForm">
+           <input type="text" id="name" placeholder="Your Name">
+    
+           <input type="email" id="email" placeholder="Your Email">
+    
+           <input type="tel" id="phone" placeholder="Your Phone Number">
+
+           <input type="date" id="birthdate">
+
+           <div class="gender">
+               <label><input type="radio" name="gender" value="Male"> Male</label>
+               <label><input type="radio" name="gender" value="Female"> Female</label>
+           </div>
+
+    <textarea id="messageText" placeholder="Your Message"></textarea>
+    <button type="submit">Submit</button>
+</form>
+
+        <div class="result-box" id="result">
+            <p>Form result will appear here...</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Created by Khiena Salsabiila Susanty</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
